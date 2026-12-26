@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1c28" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <title>Hồ Câu Phi Hổ 3D</title>
+</head>
+<body>
+  <div id="app">
+    <div id="glWrap"></div>
+
+    <!-- Top HUD -->
+    <div class="hud-top">
+      <div class="hud-row">
+        <div class="pill glass" id="moneyPill">💰 <span id="moneyText" class="gold">500k</span></div>
+        <div class="pill glass clickable" id="keepnetPill">🧺 <span id="keepnetText">0 con · 0.00 kg</span></div>
+        <div class="pill glass clickable" id="weatherBtn">
+          <span id="clockText">06:30</span>
+          <span id="weatherText" class="muted">☀ Nắng</span>
+        </div>
+      </div>
+      <div class="hud-row">
+        <button class="nav-btn" id="camBtn">🎥 <span id="camLabel">3D</span></button>
+        <button class="nav-btn" id="fsBtn" title="Toàn màn hình & xoay ngang">⛶</button>
+        <button class="nav-btn" id="soundBtn">🔊</button>
+      </div>
+    </div>
+
+    <!-- Right PIP Float Zoom -->
+    <div class="pip-box glass">
+      <div class="pip-head">
+        <span><i id="liveDot" class="dot"></i>Soi phao</span>
+        <span id="floatReadout">6.0 nấc</span>
+      </div>
+      <canvas id="floatPip"></canvas>
+      <canvas id="rhythmChart"></canvas>
+    </div>
+
+    <!-- Bite Badge -->
+    <div id="biteBadge" class="bite-badge">❗ PHAO TỤT! ĐÓNG CÁ!</div>
+
+    <!-- Fight Bar -->
+    <div id="fightHud" class="fight-hud glass">
+      <div class="fight-grid">
+        <div>
+          <div class="mlbl"><span>Sức cá</span><span id="fishPct">100%</span></div>
+          <div class="mtrack"><div id="fishBar" class="mfill fish"></div></div>
+        </div>
+        <div id="rodCall" class="call-txt">Dòng cá</div>
+        <div>
+          <div class="mlbl"><span>Sức cần</span><span id="rodPct">20%</span></div>
+          <div class="mtrack"><div id="rodBar" class="mfill rod"></div></div>
+        </div>
+      </div>
+      <div id="teleLine" class="tele">cần 42° · lực kéo ổn định</div>
+    </div>
+
+    <!-- Bottom Thumb Controls -->
+    <div class="hud-bottom">
+      <div class="dock-left">
+        <button class="cmd-btn" id="chumBtn">🥄 <span>Xả ổ</span></button>
+        <button class="cmd-btn" id="lookBtn">👁 <span>Xoay</span></button>
+        <button class="cmd-btn" id="sellBtn">💰 <span>Bán cá</span></button>
+      </div>
+      <div class="dock-right">
+        <button class="net-btn" id="scoopBtn">🥅 Vớt cá</button>
+        <button class="main-btn" id="mainBtn">
+          <span id="mainTxt">🎣 Ra cần</span>
+          <small id="mainSub">Chạm để thả phao</small>
+        </button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
