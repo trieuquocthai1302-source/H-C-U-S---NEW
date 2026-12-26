@@ -1,0 +1,18 @@
+{
+  "name": "Hồ Câu Phi Hổ 3D",
+  "short_name": "Phi Hổ 3D",
+  "description": "Game mô phỏng câu đài 3D tối ưu cho điện thoại.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08151d",
+  "theme_color": "#0c1c28",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
